@@ -2,6 +2,6 @@
 # before Dependabot's 7-day release-age rule has let it through.
 requests==2.34.2
 certifi==2026.10.23
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
 idna==3.20
 urllib3==2.8.0
