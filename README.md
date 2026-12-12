@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=2026-12-11-1246">
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=2026-12-11-1246">
-  <img alt="Kyle Holcomb's GitHub Stats" src="light_mode.svg?v=2026-12-11-1246">
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=2026-12-12-1256">
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=2026-12-12-1256">
+  <img alt="Kyle Holcomb's GitHub Stats" src="light_mode.svg?v=2026-12-12-1256">
 </picture>
 
 ---
