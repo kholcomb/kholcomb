@@ -124,7 +124,7 @@
     <text x="830" y="982" class="comment">│</text>
     <text x="50" y="997" class="comment">├──────────────────────────────────────────────────────────────────────────────────┤</text>
     <text x="50" y="1017" class="comment">│</text>
-    <text x="60" y="1017" class="value" style="font-weight: 600">heckler <tspan class="comment">★ 1</tspan></text>
+    <text x="60" y="1017" class="value" style="font-weight: 600">heckler <tspan class="comment">★ 2</tspan></text>
     <text x="830" y="1017" class="comment">│</text>
     <text x="50" y="1037" class="comment">│</text>
     <text x="60" y="1037" class="comment" style="font-size: 13px">Detect dangerous invisible Unicode characters in source code and depen...</text>
@@ -156,5 +156,5 @@
     </g>
 
     <!-- Footer -->
-    <text x="50" y="1262" class="footer">Last updated: December 19, 2026 at 03:02 AM UTC</text>
+    <text x="50" y="1262" class="footer">Last updated: December 20, 2026 at 02:48 AM UTC</text>
 </svg>

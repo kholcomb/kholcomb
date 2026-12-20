@@ -5,7 +5,7 @@
   "followers": 3,
   "following": 12,
   "public_repos": 4,
-  "total_stars": 1,
+  "total_stars": 2,
   "language_percentages": [
     [
       "Python",
@@ -32,7 +32,7 @@
     {
       "name": "heckler",
       "description": "Detect dangerous invisible Unicode characters in source code and dependencies",
-      "stars": 1,
+      "stars": 2,
       "language": "Python",
       "url": "https://github.com/kholcomb/heckler"
     },
@@ -51,5 +51,5 @@
       "url": "https://github.com/kholcomb/kholcomb"
     }
   ],
-  "updated_at": "December 19, 2026 at 03:02 AM UTC"
+  "updated_at": "December 20, 2026 at 02:48 AM UTC"
 }
